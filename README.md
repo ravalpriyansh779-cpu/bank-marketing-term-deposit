@@ -95,6 +95,3 @@ Lowering the threshold means calling many more people to catch more buyers; rais
 
 ## Special reasoning question
 A feature that is **correlated with the target** is statistically informative in historical data. A feature that is **unavailable at prediction time** is one whose value does not exist (or is not final) at the moment the decision must be made. They are different tests, and a feature can pass the first and fail the second: `duration` is strongly correlated with subscription precisely because it is a consequence of the call (a customer who is interested talks longer; duration 0 means "no"). Using it gives inflated offline scores and a model that cannot be run before dialling. Correlation tells you whether a feature is useful; availability tells you whether it is *allowed*. Features should be kept only if they pass both.
-
-## AI assistance disclosure
-This solution was built with substantial AI assistance (Claude). I reviewed the code and results and can explain the solution.
